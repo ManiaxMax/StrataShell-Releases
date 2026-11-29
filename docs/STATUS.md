@@ -1,6 +1,6 @@
 # Current release status
 
-Beta [20261128-092555](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/20261128-092555) reduces work during workspace switches, reuses Cube and Rail and Dock rendering resources, and improves responsiveness in Files, Browser, Settings, and the media equalizer. Sustained presentation at 60 FPS on physical displays and installed verification remain pending. Existing AppData installations keep their location during normal updates.
+Beta [20261128-214005](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/20261128-214005) keeps workspace and wallpaper transitions moving when render callbacks stall, speeds up thumbnail loading in STRATA Files, and reduces drawing work in glass borders, the screensaver, and the audio spectrum. Sustained presentation at 60 FPS on physical displays and installed verification remain pending. Existing AppData installations keep their location during normal updates.
 
 Updated November 18, 2026 for [Stable 1.0.26](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/v1.0.26). The [release feed](https://github.com/ManiaxMax/StrataShell-Releases/releases) confirms public availability.
 
