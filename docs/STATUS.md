@@ -1,6 +1,6 @@
 # Current release status
 
-Beta [20261129-083006](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/20261129-083006) raises Glass Transparency to 90%, adds icons to the STRATA Files context menu, and improves responsiveness in workspace transitions, Dock minimize, Wallpaper Studio, and search. Sustained presentation at 60 FPS on physical displays and installed verification remain pending. Existing AppData installations keep their location during normal updates.
+Beta [20261130-162020](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/20261130-162020) adds a read-only Files preview, Browser tab search and privacy controls, and improves responsiveness in Settings, Terminal, Paint, and other STRATA apps. Sustained presentation at 60 FPS on physical displays and installed verification remain pending. Existing AppData installations keep their location during normal updates.
 
 Updated November 30, 2026 for [Stable 1.0.28](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/v1.0.28).
 
