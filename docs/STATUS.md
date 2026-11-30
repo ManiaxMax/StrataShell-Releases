@@ -2,9 +2,9 @@
 
 Beta [20261129-083006](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/20261129-083006) raises Glass Transparency to 90%, adds icons to the STRATA Files context menu, and improves responsiveness in workspace transitions, Dock minimize, Wallpaper Studio, and search. Sustained presentation at 60 FPS on physical displays and installed verification remain pending. Existing AppData installations keep their location during normal updates.
 
-Updated November 18, 2026 for [Stable 1.0.26](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/v1.0.26). The [release feed](https://github.com/ManiaxMax/StrataShell-Releases/releases) confirms public availability.
+Updated November 29, 2026 for [Stable 1.0.27](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/v1.0.27).
 
-Stable 1.0.26 promotes Beta 20261118-160030, including Files Open With, directional slot entry, shared live playback and High live frost. Matching self-contained Setup and portable packages include safe defaults, the .NET 10 Desktop runtime and exactly 24 approved wallpapers. See the [1.0.26 release notes](RELEASE_NOTES_1.0.26.md). Clock expansion stutter and installed/hardware acceptance remain open.
+Stable 1.0.27 includes the changes through Beta 20261129-083006. See the [1.0.27 release notes](RELEASE_NOTES_1.0.27.md) for workspace, glass, and first-party app changes. Physical and hardware acceptance remain open.
 
 The prerelease channel is **Beta**, formerly Preview. Older installed builds retain the Preview label until updated; saved selections remain compatible. The [October 25 Beta](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/20261025-235549) is a lightweight update requiring a compatible Stable installation or registered .NET runtime. The external STRATA Launcher checks Stable only.
 
