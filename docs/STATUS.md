@@ -1,6 +1,6 @@
 # Current release status
 
-Beta [20261201-074505](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/20261201-074505) recognizes three-finger workspace swipes when fingers land in sequence. After a partial lift, all fingers must lift before the next swipe. Sustained presentation at 60 FPS on physical displays and installed verification remain pending. Existing AppData installations keep their location during normal updates.
+Beta [20261201-090450](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/20261201-090450) keeps windows and wallpaper aligned as workspace slides settle, and uses the desktop wallpaper crop on Cube faces. Sustained presentation at 60 FPS on physical displays and installed verification remain pending. Existing AppData installations keep their location during normal updates.
 
 Updated November 30, 2026 for [Stable 1.0.28](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/v1.0.28).
 
