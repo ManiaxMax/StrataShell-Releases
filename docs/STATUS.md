@@ -1,6 +1,6 @@
 # Current release status
 
-Beta [20261201-071210](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/20261201-071210) polishes the Browser menu and STRATA Files preview, restores the administrator Terminal command field, and improves touchpad compatibility. Sustained presentation at 60 FPS on physical displays and installed verification remain pending. Existing AppData installations keep their location during normal updates.
+Beta [20261201-072806](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/20261201-072806) preserves the native frame and composition of Citrix HDX sessions and avoids repeated requests for the same tile bounds. Sustained presentation at 60 FPS on physical displays and installed verification remain pending. Existing AppData installations keep their location during normal updates.
 
 Updated November 30, 2026 for [Stable 1.0.28](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/v1.0.28).
 
