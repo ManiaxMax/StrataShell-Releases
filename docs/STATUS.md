@@ -1,6 +1,6 @@
 # Current release status
 
-Beta [20261130-162020](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/20261130-162020) adds a read-only Files preview, Browser tab search and privacy controls, and improves responsiveness in Settings, Terminal, Paint, and other STRATA apps. Sustained presentation at 60 FPS on physical displays and installed verification remain pending. Existing AppData installations keep their location during normal updates.
+Beta [20261201-060521](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/20261201-060521) adds touchpad-controlled workspace transitions, Files subfolder search and drive mapping, native opening of Browser downloads, and Terminal right-click paste. It also improves widget, Rail, and Dock rendering. Sustained presentation at 60 FPS on physical displays and installed verification remain pending. Existing AppData installations keep their location during normal updates.
 
 Updated November 30, 2026 for [Stable 1.0.28](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/v1.0.28).
 
