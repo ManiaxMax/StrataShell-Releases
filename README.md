@@ -13,7 +13,7 @@
 ## Download and release status
 
 - **Stable:** [1.0.28](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/v1.0.28) has a complete Windows 11 x64 Setup and portable ZIP with the .NET 10 Desktop runtime and 24 approved 4K wallpapers. [Release notes](docs/RELEASE_NOTES_1.0.28.md).
-- **Beta:** [20261201-090450](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/20261201-090450) keeps windows and wallpaper aligned as workspace slides settle, and uses the desktop wallpaper crop on Cube faces. The lightweight update requires a compatible Stable installation or registered runtime.
+- **Beta:** [20261201-100552](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/20261201-100552) moves apps and still wallpaper together during eligible touchpad slides, improves Cube rendering, and lets STRATA Browser reuse a matching tab capture on return. The lightweight update requires a compatible Stable installation or registered runtime.
 
 For a fresh installation, start with [Stable](https://github.com/ManiaxMax/StrataShell-Releases/releases/latest). In STRATA, **Settings → Updates** selects Stable or Beta and installs available updates. The external STRATA Launcher checks Stable only. Beta was previously named Preview; older installed builds retain that label until updated, and saved channel preferences carry over. Read [installation and recovery](docs/INSTALLATION.md) before using STRATA as your sign-in shell. STRATA is experimental alpha software; source and package checks do not establish physical installed-shell acceptance. [Current verification status](docs/STATUS.md).
 

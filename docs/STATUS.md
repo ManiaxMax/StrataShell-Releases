@@ -1,6 +1,6 @@
 # Current release status
 
-Beta [20261201-090450](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/20261201-090450) keeps windows and wallpaper aligned as workspace slides settle, and uses the desktop wallpaper crop on Cube faces. Sustained presentation at 60 FPS on physical displays and installed verification remain pending. Existing AppData installations keep their location during normal updates.
+Beta [20261201-100552](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/20261201-100552) moves apps and still wallpaper together during eligible touchpad slides, improves Cube rendering, and lets STRATA Browser reuse a matching tab capture on return. Sustained presentation at 60 FPS on physical displays and installed verification remain pending. Existing AppData installations keep their location during normal updates.
 
 Updated November 30, 2026 for [Stable 1.0.28](https://github.com/ManiaxMax/StrataShell-Releases/releases/tag/v1.0.28).
 
