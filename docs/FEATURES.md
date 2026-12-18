@@ -12,6 +12,10 @@ STRATA Shell is an experimental Windows 11 desktop shell. See [release status](S
 
 Each monitor has its own active workspace and layout state. A fresh installation has five workspaces; the setting supports up to ten. Use **Super + Ctrl + D** for Floating/Tiled, **Super + Ctrl + S** for Sphered, and **Super + Ctrl + W** for the active mode's views or widgets. See [Floating and Tiled](FLOATING_MODE.md) and [keybindings](KEYBINDS.md).
 
+## Rail flyouts
+
+On Beta, select a Rail icon to open Power, Quick Menu, Wi-Fi, Bluetooth, audio, battery, calendar, or App Info. The panel opens inward from that icon and joins the Rail with the same curved edges as the App Menu. This works on every screen edge in Solid and Split Rail. Quick Menu subpages stay attached to the original icon. Reduced Motion skips the reveal without changing the shape. Panels opened from commands appear on their own.
+
 ## Wallpaper and appearance
 
 The active wallpaper supplies STRATA's color palette. Choose Auto, Light or Dark appearance and adjust glass, blur, bloom, transparency, motion and rendering quality in Settings. Stable includes 24 approved 4K wallpapers: 12 colors in Light and Dark. Beta updates do not include the wallpaper library. The screensaver uses the same theme palette; see [screensaver behavior](SCREENSAVER.md).
