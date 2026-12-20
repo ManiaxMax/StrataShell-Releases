@@ -14,7 +14,7 @@ Each monitor has its own active workspace and layout state. A fresh installation
 
 ## Rail flyouts
 
-On Beta, select a Rail icon to open Power, Quick Menu, Wi-Fi, Bluetooth, audio, battery, calendar, or App Info. The panel opens inward from that icon and joins the Rail with the same curved edges as the App Menu. This works on every screen edge in Solid and Split Rail. Quick Menu subpages stay attached to the original icon. Reduced Motion skips the reveal without changing the shape. Panels opened from commands appear on their own.
+Select a Rail icon to open Power, Quick Menu, Wi-Fi, Bluetooth, audio, battery, calendar, or App Info. The panel opens inward from that icon and joins the Rail with the same curved edges as the App Menu. This works on every screen edge in Solid and Split Rail. Quick Menu subpages stay attached to the original icon. Reduced Motion skips the reveal without changing the shape. Panels opened from commands appear on their own.
 
 ## Wallpaper and appearance
 
